@@ -4,10 +4,11 @@ WYRE Technology brand theme for Astro Starlight documentation sites.
 
 ## Installation
 
-First, configure npm to use GitHub Packages for the `@wyre-ai` scope. Create or update `.npmrc` in your project:
+Configure npm to use GitHub Packages for the `@wyre-ai` scope in your user-level `~/.npmrc`:
 
 ```
 @wyre-ai:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=<a GitHub token with read:packages>
 ```
 
 Then install:
@@ -15,6 +16,8 @@ Then install:
 ```bash
 npm install @wyre-ai/astro-theme
 ```
+
+This package was previously published as `@wyre-technology/astro-theme`.
 
 ## Usage
 
