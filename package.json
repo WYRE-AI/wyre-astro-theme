@@ -24,8 +24,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/WYRE-AI/wyre-astro-theme.git"
+    "url": "git+https://github.com/WYRE-AI/wyre-astro-theme.git"
   },
+  "bugs": {
+    "url": "https://github.com/WYRE-AI/wyre-astro-theme/issues"
+  },
+  "homepage": "https://github.com/WYRE-AI/wyre-astro-theme#readme",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
     "access": "public"
