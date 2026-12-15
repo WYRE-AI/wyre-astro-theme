@@ -1,6 +1,6 @@
 {
   "name": "@wyre-ai/astro-theme",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "WYRE Technology brand theme for Astro Starlight documentation sites",
   "type": "module",
   "main": "./src/index.js",
@@ -36,6 +36,11 @@
   },
   "peerDependencies": {
     "@astrojs/starlight": ">=0.20.0",
-    "astro": ">=4.0.0"
+    "astro": ">=4.0.0 <8.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@astrojs/starlight": {
+      "optional": true
+    }
   }
 }
